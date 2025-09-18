@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/travel-app-pages/static/css/main.f896abd4.css",
+    "main.js": "/travel-app-pages/static/js/main.61d5d1e8.js",
+    "static/js/453.0f599d34.chunk.js": "/travel-app-pages/static/js/453.0f599d34.chunk.js",
+    "static/media/place.svg": "/travel-app-pages/static/media/place.7d64241c68d27142eb06e55910cd545d.svg",
+    "index.html": "/travel-app-pages/index.html",
+    "static/media/logo.svg": "/travel-app-pages/static/media/logo.5c4eda4450d0e16102da816513cee50f.svg",
+    "static/media/search.svg": "/travel-app-pages/static/media/search.7be215390b32411f36b63ed68dabe0ed.svg",
+    "main.f896abd4.css.map": "/travel-app-pages/static/css/main.f896abd4.css.map",
+    "main.61d5d1e8.js.map": "/travel-app-pages/static/js/main.61d5d1e8.js.map",
+    "453.0f599d34.chunk.js.map": "/travel-app-pages/static/js/453.0f599d34.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f896abd4.css",
+    "static/js/main.61d5d1e8.js"
+  ]
+}
